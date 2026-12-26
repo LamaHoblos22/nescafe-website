@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NESCAFÉ Coffee House</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">NESCAFÉ</a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation">☰</button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="small-title">WELCOME TO OUR COFFEE HOUSE</p>
+
+            <h1>Enjoy Your Perfect Coffee</h1>
+
+            <p>
+                Every cup tells a story.
+                Discover the taste of happiness.
+            </p>
+
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+
+        <p class="small-title">OUR SPECIAL SELECTION</p>
+        <h2 class="section-title">Our Coffee Menu</h2>
+
+        <p class="section-subtitle">
+            Discover your favorite coffee and desserts.
+        </p>
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&q=85"
+                    alt="Cappuccino">
+                <div class="menu-info">
+                    <h3>Cappuccino</h3>
+                    <p>Espresso with creamy steamed milk.</p>
+                    <span class="price">$3.00</span>
+                    <button class="order-btn" data-product="Cappuccino">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=700&q=85"
+                    alt="Espresso">
+                <div class="menu-info">
+                    <h3>Espresso</h3>
+                    <p>Strong and rich classic coffee.</p>
+                    <span class="price">$2.00</span>
+                    <button class="order-btn" data-product="Espresso">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=85"
+                    alt="Latte">
+                <div class="menu-info">
+                    <h3>Nescafé Latte</h3>
+                    <p>Smooth coffee with creamy milk.</p>
+                    <span class="price">$3.50</span>
+                    <button class="order-btn" data-product="Nescafé Latte">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=85"
+                    alt="Iced Coffee">
+                <div class="menu-info">
+                    <h3>Iced Coffee</h3>
+                    <p>Refreshing and delicious cold coffee.</p>
+                    <span class="price">$3.50</span>
+                    <button class="order-btn" data-product="Iced Coffee">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=85"
+                    alt="Mocha">
+                <div class="menu-info">
+                    <h3>Mocha</h3>
+                    <p>Delicious chocolate mixed with coffee.</p>
+                    <span class="price">$4.00</span>
+                    <button class="order-btn" data-product="Mocha">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85"
+                    alt="Chocolate Cake">
+                <div class="menu-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>Delicious chocolate dessert.</p>
+                    <span class="price">$4.50</span>
+                    <button class="order-btn" data-product="Chocolate Cake">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=85"
+                alt="Coffee preparation">
+        </div>
+
+        <div class="about-content">
+            <p class="small-title">OUR STORY</p>
+            <h2>About Our Coffee House</h2>
+
+            <p>
+                Welcome to our coffee house!
+                A cozy place where coffee lovers can enjoy
+                delicious drinks and sweet moments.
+            </p>
+
+            <p>
+                Our goal is to make every coffee moment special.
+                Come and enjoy your favorite cup with us.
+            </p>
+
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <p class="small-title">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h2 class="section-title">Visit Our Coffee House</h2>
+
+        <p>
+            Have a question or want to order?
+            Contact us through WhatsApp.
+        </p>
+
+        <button class="btn whatsapp-btn" id="whatsappContact">
+            Contact Us on WhatsApp
+        </button>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>NESCAFÉ</h2>
+        <p>Enjoy every moment, one cup at a time.</p>
+        <p class="copyright">
+            © 2026 NESCAFÉ Coffee House. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
